@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mykytasch.github.io/sitemap.xml
