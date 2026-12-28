@@ -125,8 +125,10 @@ main>h2.sec{margin-top:72px;scroll-margin-top:90px}.secsub{color:var(--mute);mar
 .cmp th img{width:96px;height:58px;object-fit:cover;object-position:top;border-radius:4px}
 .cmp small{display:block;font-weight:400;color:var(--mute)}
 .cmp td b{display:block;font-size:19px}.cmp td i{font-style:normal;font-size:13px}
-.cmp i.yes{color:#15803d;font-weight:800}.cmp i.no{color:var(--mute)}
-@media(prefers-color-scheme:dark){.cmp i.yes{color:#4ade80}}
+.legend{list-style:none;padding:0;color:var(--mute);font-size:15px}.legend i{font-style:normal;font-weight:800;margin-inline-end:8px}
+.legend i.yes,.cmp i.yes{color:#15803d}.cmp i.bad,.legend i.bad{color:#b91c1c}
+.cmp i.yes{font-weight:800}.cmp i.no{color:var(--mute)}
+@media(prefers-color-scheme:dark){.cmp i.yes,.legend i.yes{color:#4ade80}.cmp i.bad,.legend i.bad{color:#f87171}}
 @media(max-width:700px){.cmp thead{display:none}.cmp tr{display:grid;grid-template-columns:repeat(3,1fr)}.cmp tbody th{grid-column:1/-1;border:0}
 .cmp tr[hidden]{display:none}.cmp td:before{content:attr(data-l);display:block;font-size:11px;text-transform:uppercase;color:var(--mute)}}
 .grid .card img{object-position:top;height:113%}
