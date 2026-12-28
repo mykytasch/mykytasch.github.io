@@ -1,149 +1,159 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Milk line (draft)</title><style>body{max-width:860px;margin:0 auto;padding:24px;font:17px/1.65 -apple-system,sans-serif;color:#14171c}table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0}th,td{border:1px solid #ccc;padding:6px 9px;text-align:left}th{background:#10151d;color:#fff}h2{border-top:4px solid #10151d;padding-top:12px;margin-top:44px}</style><p style="border:2px solid #c2410c;padding:12px;border-radius:8px"><strong>Draft for review.</strong> Figures have not been checked a second time. Do not make investment decisions from this page.</p><p>This is a working plan for one plant: a 1,000 litre-per-hour plate pasteuriser that receives raw milk in the morning, sends out 500 ml pouches, and turns surplus cream into ghee. It is priced in Kenya, late 2026, because a government farmgate price, fuel ceiling and power tariff can be checked there. Elsewhere, keep the physics and replace the prices. Money is in Kenyan shillings (KSh); US$1 is about KSh 130.</p>
-<p><strong>The result in one sentence:</strong> at 5,000 litres a day, the investment returns (10 years, 15% a year, after tax) if the plant receives at least <strong>KSh 88 per litre of packed milk</strong> when raw milk costs KSh 65; the plan assumes KSh 105.</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A small milk plant lives or dies on 23 shillings a litre (draft)</title><style>
+:root{--bg:#fbfaf7;--fg:#1c1f23;--mut:#62676e;--line:#d9d6ce;--box:#f1eee6;--acc:#a53f1a}
+@media(prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e8e6e1;--mut:#a3a8ae;--line:#363a40;--box:#1e2328;--acc:#f0936c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:19px/1.65 Charter,"Iowan Old Style",Georgia,serif}
+article{max-width:700px;margin:0 auto;padding:20px 20px 80px}
+h1,h2,h3,.kicker,table,.box,figcaption,.notice,nav{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1{font-size:clamp(31px,6.4vw,48px);line-height:1.08;letter-spacing:-.02em;margin:.25em 0 .35em}
+h2{font-size:27px;line-height:1.2;margin:2.4em 0 .6em}h3{font-size:20px;margin:1.8em 0 .4em}
+.stand{font-size:21px;line-height:1.5;color:var(--mut);margin:0 0 18px}.kicker{color:var(--acc);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+a{color:var(--acc)}sup{font-size:.62em;line-height:0}
+.notice{font-size:13px;border:1px solid var(--acc);border-radius:6px;padding:7px 11px}
+.box{background:var(--box);border-left:5px solid var(--acc);border-radius:6px;padding:14px 18px;font-size:16px;line-height:1.5;margin:18px 0}.box p{margin:0 0 8px}.box ul{margin:0;padding-left:20px}
+.tw{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.4}th,td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}th{border-bottom:2px solid var(--fg)}
+figure{margin:28px 0}img{width:100%;height:auto;border-radius:6px}figcaption{font-size:13.5px;color:var(--mut);margin-top:6px}
+.flow,.chart{display:block;margin:0 auto;width:100%;max-width:440px;height:auto}.chart{max-width:560px}
+.f{font-family:ui-monospace,Menlo,monospace;font-size:15px;background:var(--box);padding:12px;border-radius:6px;overflow-x:auto}
+ol.src{font-size:14px;line-height:1.5;word-break:break-word}
+</style></head><body><article>
+<p class="notice">Draft, figures not independently checked. Do not invest on the strength of this page.</p>
+<p class="kicker">Food processing · Feasibility</p>
+<h1>A small milk plant lives or dies on 23 shillings a litre</h1>
+<p class="stand">What it takes for a 1,000-litre-an-hour pasteurising line to earn back its money, followed from the farmer’s can to the shop fridge. Priced in Kenya, built to be re-priced anywhere.</p>
 
-<h2>Milk intake decides the size</h2>
-<p>The machine is rated per hour, but the plant earns per day. Five thousand litres a day is only five hours of pasteurising. It may also be about 500 small farms delivering 10 litres each (an assumption about your district). Count the milk before buying anything.</p>
-<p>Raw milk is weighed, tested (smell, temperature, acidity or alcohol test, density, fat, antibiotics), filtered and cooled to 4 °C. Rejected milk goes back to the supplier. The farm price used is KSh 65 per litre, the government figure announced in October 2026, plus KSh 3 for collection (assumption, range 1–6).</p>
-<p>Cooling is a large and often forgotten load. Taking 5,000 litres from 28 °C to 4 °C removes about 486 MJ (135 kWh of heat). Doing that in three hours needs about 45 kW of cooling, more than small bulk tanks normally deliver. So the line has an intake plate cooler fed by an ice-water store that is charged over ten hours, at about 14 kW.</p>
+<p>Buy a litre of raw milk for KSh 65. To get your investment back, you must sell it on, clean, cold and packed, for at least KSh 88. That gap has to pay for fuel, film, wages, trucks, spoiled milk, tax and the machines themselves.</p>
 
-<h2>What the plate pasteuriser does</h2>
-<p>It is a stack of thin stainless plates with milk and another liquid flowing on alternate sides. In sequence:</p>
-<div style="overflow-x:auto"><table>
-<tr><th>Section</th><th>Milk temperature</th><th>What happens</th></tr>
-<tr><td>Balance tank and pump</td><td>4 °C</td><td>Keeps flow steady and the plates full</td></tr>
-<tr><td>Regeneration (heating side)</td><td>4 → about 63 °C</td><td>Cold raw milk takes heat from hot pasteurised milk</td></tr>
-<tr><td>Separator and homogeniser</td><td>about 63 °C</td><td>Cream drawn off, fat set to 3.3%, fat globules broken up</td></tr>
-<tr><td>Heater</td><td>→ 73 °C</td><td>Hot water from the boiler</td></tr>
-<tr><td>Holding tube and diversion valve</td><td>73 °C, at least 16 s</td><td>Under-heated milk is automatically sent back</td></tr>
-<tr><td>Regeneration (cooling side)</td><td>73 → about 14 °C</td><td>Gives its heat to the incoming milk</td></tr>
-<tr><td>Chilled section</td><td>14 → 4 °C</td><td>Ice water</td></tr>
-</table></div>
-<p>73 °C for 16 seconds is the high-temperature short-time condition in the East African standard for pasteurised milk, which also sets a 3.25% minimum fat for whole milk. Check the current edition. At 1,000 L/h, 16 s is only 4.4 litres of tube; design for 20 s (5.6 litres, about 5.6 m of 38 mm tube) because milk in the centre of the pipe travels faster than average.</p>
-<p>Insist in the order on the holding tube, automatic flow diversion, temperature recorder, and higher pressure on the pasteurised side than the raw side. A US$15,000 listing for a 1,000 L/h set includes plates, tanks, pumps, hot-water unit and controls, but does not state its regeneration or show these safety items. Get them in writing.</p>
+<div class="box"><p><strong>The line pays back if all of these hold</strong> (10 years, 15% a year required return, after tax):</p>
+<ul>
+<li><strong>Price to the plant: at least KSh 88</strong> per packed litre, at 5,000 litres a day and raw milk at 65.</li>
+<li><strong>Intake: at least 2,000 litres a day</strong>, every day, if you get KSh 105. At 1,000 litres you need 134.</li>
+<li><strong>Raw milk: no more than KSh 81</strong>, if you sell at 105 and handle 5,000 litres.</li>
+<li><strong>Money on the table: about KSh 33.7 million</strong> (US$260,000), including cash tied up in credit and running costs.</li>
+</ul>
+<p style="margin-top:8px">At the planned KSh 105 and 5,000 litres, the cash comes back in about 1.8 years of operation, or 2.2 once you charge 15% a year for it. Those are model results, not promises.</p></div>
 
-<h2>Energy and water: what regeneration is worth</h2>
-<p>Heat still to be supplied, per 1,000 litres (1,030 kg, specific heat 3.93 kJ/kg·K, rise of 69 K):</p>
-<p><em>Q = 1,030 × 3.93 × 69 × (1 − R) = 279 MJ × (1 − R)</em></p>
-<p>R is the fraction recovered. The same quantity is left for the chiller after regeneration. Large modern units reach 94–95% (Tetra Pak handbook); this plan asks a small one for 85%.</p>
-<div style="overflow-x:auto"><table>
-<tr><th>R</th><th>Diesel, whole plant (L/day)</th><th>Electricity (kWh/day)</th><th>Break-even price (KSh/L)</th></tr>
-<tr><td>0</td><td>71</td><td>434</td><td>91</td></tr>
-<tr><td>0.50</td><td>42</td><td>357</td><td>89</td></tr>
-<tr><td>0.75</td><td>28</td><td>318</td><td>88</td></tr>
-<tr><td>0.85</td><td>22</td><td>302</td><td>88</td></tr>
-<tr><td>0.92</td><td>18</td><td>291</td><td>88</td></tr>
-</table></div>
-<p>Fuel does not decide the investment. Regeneration still matters for equipment size: at R = 0.75 the pasteurised milk needs 19 kW of final cooling, which with 14 kW of intake cooling is close to a 35 kW chiller. Below that, buy a bigger chiller. More plates are cheap: the area needed rises as R/(1 − R), from roughly 1.6 m² at 85% to 3.2 m² at 92% (assumed heat transfer 4,000 W/m²·K).</p>
-<p>Daily water is taken as 1.5 litres per litre of milk, 7.5 m³ (assumption, range 1–3). The daily 302 kWh is mostly refrigeration (cold room 72, milk cooling 77), then homogeniser 38, pasteuriser set 36, separator 28, fillers and air 22, other 30.</p>
+<figure><img src="https://mykytasch.github.io/img/milk-pasteurizer.jpg" alt="Plate heat exchanger, pumps and a rack of holding tubes in a white processing room" width="1400" height="788"><figcaption>AI-generated illustration, not a real plant or a specific product. The tube rack is far bigger than the few metres of holding tube a 1,000 L/h line needs.</figcaption></figure>
 
-<h2>Cleaning (CIP)</h2>
-<p>Milk leaves protein and mineral deposits on hot plates, so the line is cleaned in place every production day. The programme below is the Tetra Pak handbook's for a pasteuriser:</p>
-<div style="overflow-x:auto"><table>
-<tr><th>Step</th><th>Time</th><th>Conditions</th></tr>
-<tr><td>Warm pre-rinse</td><td>10 min</td><td>water</td></tr>
-<tr><td>Alkali</td><td>30 min</td><td>0.5–2% caustic soda, 75 °C</td></tr>
-<tr><td>Rinse</td><td>5 min</td><td>warm water</td></tr>
-<tr><td>Acid</td><td>20 min</td><td>0.5–1.5% nitric acid, 70 °C</td></tr>
-<tr><td>Cold rinse and cool-down</td><td>about 8 min or more</td><td>water</td></tr>
-<tr><td>Next morning, disinfection</td><td>10–15 min</td><td>water at 90–95 °C</td></tr>
-</table></div>
-<p>Tanks, separator, fillers and crates need cleaning too. The budget is KSh 3,000 a day for chemicals and 7.3 L of diesel for hot water (both assumptions). Gloves, goggles and a separate acid store are not optional.</p>
+<h2>First, count the milk</h2>
+<p>A pasteuriser is rated by the hour. A business earns by the day. Five thousand litres is only five hours of running on a 1,000 L/h line.</p>
+<p>It can also mean 500 farms bringing 10 litres each (an assumption; count your own district). That is the hard part. A supplier can ship you a heat exchanger. Nobody can ship you 500 reliable farmers.</p>
+<p>The fixed bill barely moves when the cans arrive half empty: salaries, rent, upkeep and licences come to about KSh 9.35 million a year in this plan. Spread over fewer litres, each one must sell for more.</p>
+<figure><svg viewBox="0 0 360 260" role="img" aria-label="Break-even price falls from 134 shillings at 1,000 litres a day to 85 at 8,000" class="chart"><line x1="45" x2="345" y1="220.0" y2="220.0" stroke="currentColor" opacity=".15"/><text x="38" y="224.0" text-anchor="end" font-size="11" fill="currentColor">80</text><line x1="45" x2="345" y1="153.33333333333334" y2="153.33333333333334" stroke="currentColor" opacity=".15"/><text x="38" y="157.33333333333334" text-anchor="end" font-size="11" fill="currentColor">100</text><line x1="45" x2="345" y1="86.66666666666669" y2="86.66666666666669" stroke="currentColor" opacity=".15"/><text x="38" y="90.66666666666669" text-anchor="end" font-size="11" fill="currentColor">120</text><line x1="45" x2="345" y1="20.0" y2="20.0" stroke="currentColor" opacity=".15"/><text x="38" y="24.0" text-anchor="end" font-size="11" fill="currentColor">140</text><line x1="45" x2="345" y1="136.66666666666666" y2="136.66666666666666" stroke="#2b7a4b" stroke-dasharray="5 4"/><text x="345" y="131.66666666666666" text-anchor="end" font-size="11" fill="currentColor">planned price 105</text><polyline fill="none" stroke="#b4481f" stroke-width="3" points="45,40 66,103 87,137 129,167 214,193 340,203"/><circle cx="45" cy="40" r="4" fill="#b4481f"/><text x="49" y="33" font-size="11" fill="currentColor">134</text><circle cx="66" cy="103" r="4" fill="#b4481f"/><text x="70" y="96" font-size="11" fill="currentColor">115</text><circle cx="87" cy="137" r="4" fill="#b4481f"/><text x="91" y="130" font-size="11" fill="currentColor">105</text><circle cx="129" cy="167" r="4" fill="#b4481f"/><text x="133" y="183" font-size="11" fill="currentColor">96</text><circle cx="214" cy="193" r="4" fill="#b4481f"/><text x="218" y="209" font-size="11" fill="currentColor">88</text><circle cx="340" cy="203" r="4" fill="#b4481f"/><text x="344" y="219" font-size="11" fill="currentColor">85</text><text x="45" y="238" text-anchor="middle" font-size="11" fill="currentColor">1k</text><text x="87" y="238" text-anchor="middle" font-size="11" fill="currentColor">2k</text><text x="129" y="238" text-anchor="middle" font-size="11" fill="currentColor">3k</text><text x="214" y="238" text-anchor="middle" font-size="11" fill="currentColor">5k</text><text x="340" y="238" text-anchor="middle" font-size="11" fill="currentColor">8k</text><text x="195" y="256" text-anchor="middle" font-size="11" fill="currentColor">litres of raw milk a day</text></svg><figcaption>Price per packed litre needed to break even (KSh), by daily intake. Same equipment throughout. The 8,000 L point assumes no extra staff or cooling, so treat it as optimistic.</figcaption></figure>
+<p>The curve is steep on the left and flat on the right. Going from 2,000 to 3,000 litres cuts the required price by KSh 9. Going from 5,000 to 8,000 cuts it by only 3. <strong>Secure the first 3,000 litres before you dream about a second shift.</strong></p>
 
-<h2>Cream, skim and ghee: the material balance</h2>
-<p>Raw milk is assumed to contain 3.8% fat. Pouched milk is set to 3.3%, and the difference leaves as 40% cream.</p>
-<div style="overflow-x:auto"><table>
-<tr><th>Per day</th><th>Mass (kg)</th><th>Fat (kg)</th></tr>
-<tr><td><strong>In:</strong> raw milk, 5,000 L</td><td>5,150</td><td>195.7</td></tr>
-<tr><td>Out: standardised milk</td><td>5,080</td><td>167.6</td></tr>
-<tr><td>Out: cream</td><td>70</td><td>28.1</td></tr>
-<tr><td>Ghee from that cream (95% fat recovery)</td><td>26.8</td><td>26.7</td></tr>
-<tr><td>Losses of milk (2.5%: start-up, plates, leaking pouches)</td><td>127</td><td>4.2</td></tr>
-<tr><td><strong>Saleable pouched milk</strong></td><td colspan="2">4,809 L, or 9,600 pouches</td></tr>
-</table></div>
-<p>The skim stays in the drinking milk, so there is no second product to find a buyer for. Ghee keeps without refrigeration and brings about KSh 8.2 million a year at KSh 850 per kg to the plant (assumption; one shop lists 1 kg at KSh 1,119). The cream stage lowers the break-even milk price by about KSh 3 per litre. At 3.4% raw fat it gains almost nothing, so measure your milk through a dry and a wet season before buying the separator.</p>
+<h2>Follow one litre</h2>
+<figure><svg viewBox="0 0 360 560" role="img" aria-label="Flow of milk through the plant, from intake to cold room" class="flow"><rect x="10" y="4" width="340" height="42" rx="7" fill="#2b6c8f"/><text x="180" y="22" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Intake: test, filter, chill</text><text x="180" y="38" text-anchor="middle" fill="#fff" font-size="12">28 → 4 °C</text><path d="M180 47v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="60" width="340" height="42" rx="7" fill="#2b6c8f"/><text x="180" y="78" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Balance tank and pump</text><text x="180" y="94" text-anchor="middle" fill="#fff" font-size="12">4 °C</text><path d="M180 103v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="116" width="340" height="42" rx="7" fill="#7a5ea8"/><text x="180" y="134" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Regeneration, heating side</text><text x="180" y="150" text-anchor="middle" fill="#fff" font-size="12">4 → about 63 °C</text><path d="M180 159v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="172" width="340" height="42" rx="7" fill="#56665a"/><text x="180" y="190" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Separator, then homogeniser</text><text x="180" y="206" text-anchor="middle" fill="#fff" font-size="12">about 63 °C</text><path d="M180 215v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="228" width="340" height="42" rx="7" fill="#b4481f"/><text x="180" y="246" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Heater</text><text x="180" y="262" text-anchor="middle" fill="#fff" font-size="12">63 → 73 °C</text><path d="M180 271v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="284" width="340" height="42" rx="7" fill="#b4481f"/><text x="180" y="302" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Holding tube</text><text x="180" y="318" text-anchor="middle" fill="#fff" font-size="12">73 °C, at least 16 s</text><path d="M180 327v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="340" width="340" height="42" rx="7" fill="#b4481f"/><text x="180" y="358" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Diversion valve: too cold goes back</text><text x="180" y="374" text-anchor="middle" fill="#fff" font-size="12">the safety gate</text><path d="M180 383v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="396" width="340" height="42" rx="7" fill="#7a5ea8"/><text x="180" y="414" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Regeneration, cooling side</text><text x="180" y="430" text-anchor="middle" fill="#fff" font-size="12">73 → about 14 °C</text><path d="M180 439v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="452" width="340" height="42" rx="7" fill="#2b6c8f"/><text x="180" y="470" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Ice-water section</text><text x="180" y="486" text-anchor="middle" fill="#fff" font-size="12">14 → 4 °C</text><path d="M180 495v10m-4 -5l4 5 4-5" stroke="currentColor" fill="none" stroke-width="1.5"/><rect x="10" y="508" width="340" height="42" rx="7" fill="#2b6c8f"/><text x="180" y="526" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Pouch filler and cold room</text><text x="180" y="542" text-anchor="middle" fill="#fff" font-size="12">keep cold</text></svg><figcaption>Purple stages swap heat between incoming and outgoing milk. Orange stages decide safety. Temperatures are design values.</figcaption></figure>
 
-<h2>Packing and the cold chain</h2>
-<p>Two single-head pouch fillers, each rated 2,000 bags an hour, give one spare. At 500 ml a single filler just matches the pasteuriser, so test the real speed. Allow 7 g of film per litre (3.5 g per pouch, an estimate) at KSh 350 per kg (assumption, 260–450).</p>
-<p>Pasteurised milk is not sterile. The handbook gives 7–10 days at 5–7 °C unopened. That needs a cold room, insulated delivery and shops with working fridges. Delivery is budgeted at KSh 4 per litre with a hired vehicle (assumption, 2–8). Sell what you make within a day or two; unsold returns are not covered by the 2.5% loss.</p>
+<h3>At the gate: the only place to say no cheaply</h3>
+<p>Weigh each delivery. Check smell, temperature, acidity, density, fat and antibiotics. Milk you accept here gets mixed with everyone else’s, so a bad can stops being one farmer’s problem.</p>
+<p>Pasteurising does not repair sour or adulterated milk. Reject it, record why, and tell the supplier the same day.</p>
+<p>The plan pays KSh 65, the farmgate figure announced in October 2026,<sup><a href="#s1">1</a></sup> plus 3 for collection (assumption, 1–6). The announcement also mentioned a KSh 2 quarterly bonus. If you pay it, break-even rises from 88 to 90.</p>
 
-<h2>Shifts and people</h2>
-<p>One long shift covers 5,000 litres: intake from early morning, five hours of production overlapping it, then about an hour and a half of cleaning. Milk arrives every day, so the year is 360 days with relief staff. The team is a manager, a quality technician, two operators, five people for intake, packing and cold store, two in sales and dispatch, and relief cover: KSh 500,000 a month including housing and statutory costs (assumption). For scale, the legal Nairobi basic for a machine attendant is KSh 20,455. Two shifts would allow about 10,000 litres, but need more tank, chiller and cold-room capacity than priced here.</p>
+<h3>Cooling: the load people forget</h3>
+<p>Warm milk arrives all at once. Taking 5,000 litres from 28 °C down to 4 °C means removing about 486 MJ of heat (135 kWh).</p>
+<p>Do that in three hours and you need about 45 kW of cooling. This design instead builds up a store of ice water over ten hours, at about 14 kW, and draws on it through a plate cooler. Ask your tank supplier how many hours their tank really takes to reach 4 °C, full, on a hot day.</p>
 
-<h2>Investment</h2>
-<div style="overflow-x:auto"><table>
-<tr><th>Equipment (supplier asking price or estimate)</th><th>US$</th></tr>
-<tr><td>Plate pasteuriser set, 1,000 L/h</td><td>15,000</td></tr>
-<tr><td>Cream separator</td><td>9,800</td></tr>
-<tr><td>Homogeniser, 25 MPa</td><td>3,000</td></tr>
-<tr><td>Boiler, 150 kg/h oil-fired</td><td>5,900</td></tr>
-<tr><td>Two 3,000 L cooling tanks*</td><td>9,000</td></tr>
-<tr><td>Intake plate cooler*, chiller and ice store*</td><td>13,200</td></tr>
-<tr><td>Two pouch fillers</td><td>8,600</td></tr>
-<tr><td>CIP set*, cold room*, laboratory*, ghee kettle*</td><td>19,500</td></tr>
-<tr><td>Generator, compressor, water treatment*</td><td>10,000</td></tr>
-<tr><td><strong>Equipment at source</strong></td><td><strong>94,000</strong></td></tr>
-<tr><td>× 1.6 for freight, duty, installation, spares*</td><td>150,400</td></tr>
-<tr><td>Building adaptation* and pre-opening costs*</td><td>33,000</td></tr>
-<tr><td><strong>Total: KSh 23.8 million</strong></td><td><strong>183,400</strong></td></tr>
-</table></div>
-<p>* estimate or allowance, not a quotation. A further KSh 9.9 million of working capital covers 15 days of customer credit and 5 days of running costs. Total money needed is about KSh 33.7 million (US$260,000).</p>
+<h3>Regeneration: hot milk heats cold milk</h3>
+<p>The pasteuriser is a stack of thin steel plates, with liquids flowing on alternate sides. In the first section, milk that has just been pasteurised gives its heat to raw milk on the way in. One warms while the other cools, and you pay for neither.</p>
+<p>The heat you still have to buy, per 1,000 litres (1,030 kg, specific heat 3.93 kJ/kg·K, a 69-degree rise), is:</p>
+<p class="f">279 MJ × (1 − R)</p>
+<p>R is the share recovered. Efficient modern pasteurisers can reach 95%.<sup><a href="#s2">2</a></sup> This plan asks a small one for 85%.</p>
+<div class="tw"><table class=""><thead><tr><th>Heat recovered</th><th>Diesel, L/day</th><th>Electricity, kWh/day</th><th>Break-even price, KSh/L</th></tr></thead><tbody><tr><td>None</td><td>71</td><td>434</td><td>91</td></tr><tr><td>50%</td><td>42</td><td>357</td><td>89</td></tr><tr><td>75%</td><td>28</td><td>318</td><td>88</td></tr><tr><td>85%</td><td>22</td><td>302</td><td>88</td></tr><tr><td>92%</td><td>18</td><td>291</td><td>88</td></tr></tbody></table></div>
+<p>Here is the surprise. Going from nothing to 85% saves 49 litres of diesel a day, yet moves break-even by only about KSh 3. Fuel will not decide this investment.</p>
+<p>Regeneration still matters. At 75%, final cooling needs about 19 kW, on top of 14 kW to recharge the ice store, close to the limit of a 35 kW chiller. Better recovery is mostly more plate area: roughly 1.6 m² at 85% and 3.2 m² at 92% (assumed heat transfer of 4,000 W/m²·K).</p>
+<p><strong>Read the quotation closely.</strong> One listing offers a 1,000 L/h set for US$15,000.<sup><a href="#s3">3</a></sup> Its table gives 120 kg/h of steam for the 1 t/h size. At about 2.2 MJ per kg of steam (assumption), that is roughly the heat needed with no recovery at all. Its sample temperature profile also climbs to 120 °C, and it describes no regeneration section. It may be a different process from the one you want. Ask for a 73 °C design with the recovery percentage in writing.</p>
 
-<h2>Cost of one saleable litre at 5,000 L/day</h2>
-<div style="overflow-x:auto"><table>
-<tr><th>Item</th><th>KSh per litre</th></tr>
-<tr><td>Raw milk with collection</td><td>70.74</td></tr>
-<tr><td>Delivery</td><td>4.00</td></tr>
-<tr><td>Pouch film</td><td>2.45</td></tr>
-<tr><td>Electricity (KSh 25/kWh)</td><td>1.57</td></tr>
-<tr><td>Diesel (KSh 224.76/L)</td><td>1.01</td></tr>
-<tr><td>Dairy levy, CIP chemicals, crates, water</td><td>2.05</td></tr>
-<tr><td>Staff, rent, maintenance, insurance, licences, office</td><td>5.41</td></tr>
-<tr><td><strong>Total before capital and tax</strong></td><td><strong>87.23</strong></td></tr>
-<tr><td>Revenue: milk 105.00 + ghee 4.74</td><td>109.74</td></tr>
-</table></div>
+<h3>The middle: skim off a little, break up the rest</h3>
+<p>At about 63 °C, a separator draws off cream and the milk is set to 3.3% fat. A homogeniser then breaks up the fat globules so cream does not rise in the pouch.</p>
+<p>East Africa’s standard asks at least 3.25% fat for whole milk.<sup><a href="#s4">4</a></sup> A 3.3% target leaves only 0.05 of a point to spare. Without a dependable fat tester, aim a little higher and accept slightly less cream.</p>
+<p>Assume raw milk at 3.8% fat. Each day then looks like this:</p>
+<div class="tw"><table class=""><thead><tr><th>Per day</th><th>Mass, kg</th><th>Fat, kg</th></tr></thead><tbody><tr><td><strong>In:</strong> 5,000 L raw milk</td><td>5,150</td><td>195.7</td></tr><tr><td>Out: milk at 3.3% fat</td><td>5,080</td><td>167.6</td></tr><tr><td>Out: 40% cream</td><td>70</td><td>28.1</td></tr><tr><td>Ghee from that cream (95% of fat recovered)</td><td>26.8</td><td>26.7</td></tr><tr><td>Milk lost at start-up, in plates and leaking pouches (2.5%)</td><td>127</td><td>4.2</td></tr><tr><td><strong>Saleable milk</strong></td><td>4,809 L, about 9,600 half-litre pouches</td><td>—</td></tr></tbody></table></div>
+<p>Ghee needs no fridge and brings about KSh 8.2 million a year at KSh 850 per kg (assumed ex-plant price; one shop lists branded 1 kg tins at 1,119–1,125<sup><a href="#s5">5</a></sup>).</p>
+<p>The separator lowers break-even by about KSh 3 a litre at 3.8% fat. At 3.4% it gains almost nothing. Test your suppliers’ milk through both a dry and a wet season before buying one.</p>
+
+<h3>73 °C for 16 seconds, and no shortcuts</h3>
+<p>Hot water lifts the milk the last ten degrees. It then travels through a holding tube. The East African high-temperature, short-time condition is at least 73 °C for at least 16 seconds.<sup><a href="#s4">4</a></sup></p>
+<p>At 1,000 L/h, 16 seconds is only 4.4 litres of pipe. But the fastest milk, in the middle, gets through sooner than the average. Design for about 20 seconds: 5.6 litres, or about 5.6 m of 38 mm tube.</p>
+<p><strong>The tube’s length is fixed; your pump’s speed may not be.</strong> Holding time falls as flow rises.<sup><a href="#s2">2</a></sup> An operator who speeds up the pump to finish early is quietly under-pasteurising.</p>
+<p>At the end of the tube, a diversion valve sends milk that is too cold back to the start. Canada’s inspection agency sets out what a sound installation looks like,<sup><a href="#s6">6</a></sup> and it makes a good purchase checklist wherever you are:</p>
+<ul>
+<li>The valve goes to “divert” by itself if power or air fails, within one second.</li>
+<li>Pasteurised milk is at higher pressure than raw milk in the regenerator, by at least 14 kPa. A pinhole then leaks the safe way.</li>
+<li>The holding tube slopes upward by at least 2%, so air does not collect. Air makes milk move faster.</li>
+<li>The flow control is sealed at its tested setting, and temperatures and pressures are recorded every day.</li>
+</ul>
+<p>Your own regulator’s rules come first. A recorder chart nobody reads is decoration: someone should sign it each day.</p>
+
+<h3>After the heat: where good milk goes bad</h3>
+<p>Pasteurised milk is not sterile. It lasts 7–10 days at 5–7 °C, unopened, and recontamination after heating cuts that short.<sup><a href="#s7">7</a></sup> Dirty filler nozzles, wet hands, condensation and warm storage can undo the whole line.</p>
+<p>The East African standard requires a negative phosphatase test straight after heating. It caps total plate count at 30,000 per mL and coliforms at 10 per mL.<sup><a href="#s4">4</a></sup> Budget for testing finished pouches, not only raw cans.</p>
+<p>This plan has two pouch fillers rated at 2,000 bags an hour each.<sup><a href="#s8">8</a></sup> At 500 ml, one only just matches the pasteuriser, so test the real speed with your film. Allow 7 g of film per litre at KSh 350 per kg (both assumptions).</p>
+
+<h2>Cleaning is part of production</h2>
+<p>Milk leaves protein and mineral deposits on hot plates, increasingly above 65 °C, and air makes it worse. Keep the heating surface only 2–3 degrees above pasteurising temperature.<sup><a href="#s2">2</a></sup> Running the water hotter to “be safe” bakes milk onto the plates.</p>
+<p>So the line is cleaned in place after production. This is Tetra Pak’s sequence for pasteuriser circuits:<sup><a href="#s9">9</a></sup></p>
+<div class="tw"><table class=""><thead><tr><th>Step</th><th>Time</th><th>Conditions</th></tr></thead><tbody><tr><td>Warm rinse</td><td>10 min</td><td>water</td></tr><tr><td>Alkali wash</td><td>30 min</td><td>0.5–2% solution, 75 °C</td></tr><tr><td>Rinse</td><td>5 min</td><td>warm water</td></tr><tr><td>Acid wash</td><td>20 min</td><td>0.5–1.5% solution, 70 °C</td></tr><tr><td>Cold rinse, gradual cooling</td><td>about 8 min cooling</td><td>water</td></tr><tr><td>Before next run: disinfect</td><td>10–15 min</td><td>water at 90–95 °C</td></tr></tbody></table></div>
+<p>The acid wash is the one a tired crew is tempted to skip. Don’t: it removes what alkali leaves behind. Tanks, separator, fillers and crates need their own cleaning. Staff need goggles, gloves and a separate store for acid.</p>
+
+<h2>The day, and the people in it</h2>
+<p>Intake starts early, production overlaps it and runs five hours, and cleaning takes about an hour and a half. Cows do not take weekends off, so the year is 360 days with relief staff.</p>
+<p>The team: a manager, a quality technician, two operators, five for intake, packing and cold store, two in sales and dispatch, plus relief. The model allows KSh 500,000 a month, all costs included (assumption). If you can only afford one person who understands the pasteuriser, you have no cover on the day they are ill.</p>
+
+<h2>Where the money goes</h2>
+<h3>To build</h3>
+<div class="tw"><table class=""><thead><tr><th>Item</th><th>US$</th></tr></thead><tbody><tr><td>Pasteuriser set, 1,000 L/h (listed)<sup><a href="#s3">3</a></sup></td><td>15,000</td></tr><tr><td>Cream separator (assumed, within a 3,999–19,994 listing<sup><a href="#s10">10</a></sup>)</td><td>9,800</td></tr><tr><td>Homogeniser (listed 2,000–3,000)<sup><a href="#s11">11</a></sup></td><td>3,000</td></tr><tr><td>Oil boiler, 150 kg/h (listed 3,980–5,880)<sup><a href="#s12">12</a></sup></td><td>5,900</td></tr><tr><td>Two 3,000 L cooling tanks (allowance)<sup><a href="#s13">13</a></sup></td><td>9,000</td></tr><tr><td>Plate cooler, chiller, ice store (allowance)<sup><a href="#s14">14</a></sup></td><td>13,200</td></tr><tr><td>Two pouch fillers<sup><a href="#s8">8</a></sup></td><td>8,600</td></tr><tr><td>Cleaning set, cold room, lab, ghee kettle (assumed)</td><td>19,500</td></tr><tr><td>Generator, compressor, water treatment (assumed)</td><td>10,000</td></tr><tr><td><strong>Equipment at source</strong></td><td><strong>94,000</strong></td></tr><tr><td>With freight, duty, installation, spares (×1.6, assumed)</td><td>150,400</td></tr><tr><td>Building work and pre-opening (assumed)</td><td>33,000</td></tr><tr><td><strong>Total: about KSh 23.8 million</strong></td><td><strong>183,400</strong></td></tr></tbody></table></div>
+<p>A low listing price is not a delivered, working machine. One supplier page shows a 3,000 L tank at US$1,500 but warns the price may not be exact, and lists a similar one at 6,200–7,200.<sup><a href="#s13">13</a></sup> Get three quotations.</p>
+<p>Then comes the money nobody photographs: <strong>KSh 9.9 million of working capital</strong> for 15 days of credit to customers and 5 days of running costs. Each extra day your shops take to pay locks up about KSh 0.5 million more.</p>
+
+<h3>To run: one packed litre at 5,000 litres a day</h3>
+<div class="tw"><table class=""><thead><tr><th>Cost</th><th>KSh per packed litre</th></tr></thead><tbody><tr><td>Raw milk and collection</td><td>70.74</td></tr><tr><td>Delivery (assumed 4 per litre)</td><td>4.00</td></tr><tr><td>Pouch film</td><td>2.45</td></tr><tr><td>Electricity, at 25 per kWh<sup><a href="#s15">15</a></sup></td><td>1.57</td></tr><tr><td>Diesel, at 224.76 per litre<sup><a href="#s16">16</a></sup></td><td>1.01</td></tr><tr><td>Dairy levy, cleaning chemicals, crates, water</td><td>2.05</td></tr><tr><td>Staff, rent, upkeep, insurance, licences, office</td><td>5.41</td></tr><tr><td><strong>Total before capital and tax</strong></td><td><strong>87.23</strong></td></tr><tr><td>Income: milk 105.00 plus ghee 4.74</td><td>109.74</td></tr></tbody></table></div>
+<p>Raw milk is about four-fifths of the cost. A clever boiler cannot rescue a bad milk price.</p>
 
 <h2>Solving for payback</h2>
-<p>The investment returns when the discounted cash it produces at least equals what went in:</p>
-<p><em>−C − W + Σ (t = 1…10) CF<sub>t</sub> / 1.15<sup>t</sup> + W / 1.15<sup>10</sup> ≥ 0</em></p>
-<p><em>CF = [u × 360 × (revenue per day − variable cost per day) − fixed cost] − tax</em></p>
-<p>C = 23.8 and W = 9.9 (KSh million); u is 0.60 in year 1, 0.85 in year 2, then 1; tax is 30% on profit after depreciating C over ten years. Fixed cost is 9.35 million a year. At full output revenue is 189.9 million, variable cost 141.6 million, profit before tax and depreciation 38.9 million, and cash after tax 28.0 million. Year 1 gives 14.5 million and year 2 gives 22.9 million, so the money is back after about <strong>1.8 years</strong> and the 10-year net present value is KSh 94 million. A result that good depends on the selling price, so read the boundaries before believing it.</p>
+<p>Payback means the discounted cash coming out is at least the cash going in. The model assumes 60% of full output in year one, 85% in year two, then full output, with 30% tax and ten-year straight-line depreciation. Equipment has no resale value at the end; working capital comes back.</p>
+<div class="tw"><table class=""><thead><tr><th>After operating year</th><th>Cumulative cash, KSh million</th><th>Same, discounted at 15%</th></tr></thead><tbody><tr><td>Start</td><td>−33.7</td><td>−33.7</td></tr><tr><td>1</td><td>−19.3</td><td>−21.2</td></tr><tr><td>2</td><td>+3.6</td><td>−3.8</td></tr><tr><td>3</td><td>+31.6</td><td>+14.6</td></tr><tr><td>10, incl. return of working capital</td><td>about +237</td><td>+93.5</td></tr></tbody></table></div>
+<p>The clock starts when milk first runs. Months spent building, licensing and finding customers are not counted, and they will make the real wait longer.</p>
+<h3>Price and volume together</h3>
+<p>Net present value in KSh million: what the project is worth above a 15% return. Below zero means do not build.</p>
+<div class="tw"><table class=""><thead><tr><th>Price to plant</th><th>2,000 L/day</th><th>3,000 L/day</th><th>5,000 L/day</th></tr></thead><tbody><tr><td>90</td><td>−40</td><td>−19</td><td>12</td></tr><tr><td>95</td><td>−25</td><td>−2</td><td>39</td></tr><tr><td>100</td><td>−12</td><td>15</td><td>66</td></tr><tr><td>105</td><td>0</td><td>31</td><td>94</td></tr><tr><td>110</td><td>11</td><td>48</td><td>121</td></tr></tbody></table></div>
+<h3>What moves the answer</h3>
+<p>All at 5,000 litres a day.</p>
+<div class="tw"><table class=""><thead><tr><th>Change</th><th>Price needed, KSh/L</th></tr></thead><tbody><tr><td>The plan</td><td>88</td></tr><tr><td>Raw milk 55 / 75 instead of 65</td><td>77 / 99</td></tr><tr><td>Milk losses 5% / 10% instead of 2.5%</td><td>90 / 95</td></tr><tr><td>No separator</td><td>91</td></tr><tr><td>Everything below goes wrong at once</td><td>106</td></tr></tbody></table></div>
+<p>That last row means raw milk at 68, collection 6, delivery 8, film 460, losses 4%, installation factor 2.0, ghee 600, raw fat 3.5%, heat recovery 75%, power 32 and a 20% required return. It comes out one shilling above the planned price. At 3,000 litres it becomes 116.</p>
+<p>Roughly, <strong>every extra shilling on raw milk needs a little over one more shilling on the selling price</strong>, because some milk is lost or leaves as cream.</p>
 
-<h3>Price against daily volume</h3>
-<p>Net present value, KSh million. Negative means do not build. Same equipment in every column. At 8,000 L/day (8 hours of running) no extra staff or cooling capacity has been fully costed, so treat that column as optimistic.</p>
-<div style="overflow-x:auto"><table>
-<tr><th>Price to plant, KSh/L</th><th>2,000 L/day</th><th>3,000</th><th>5,000</th></tr>
-<tr><td>90</td><td>−40</td><td>−19</td><td>12</td></tr>
-<tr><td>95</td><td>−25</td><td>−2</td><td>39</td></tr>
-<tr><td>100</td><td>−12</td><td>15</td><td>66</td></tr>
-<tr><td>105</td><td>0</td><td>31</td><td>94</td></tr>
-<tr><td>110</td><td>11</td><td>48</td><td>121</td></tr>
-</table></div>
-<p>Break-even prices are 105 at 2,000 L/day, 96 at 3,000, 88 at 5,000 and 85 at 8,000.</p>
+<h2>Can you actually get KSh 105?</h2>
+<p>This is the weakest number in the plan. KSh 105 a litre is 52.50 a half-litre pouch, before the shop adds its margin.</p>
+<p>Before a late-2026 shortage, a leading brand’s long-life half-litre sold at KSh 60–62. By early December, estate shops charged 90–105.<sup><a href="#s17">17</a></sup> A September survey of one Nairobi neighbourhood found 58–68.<sup><a href="#s18">18</a></sup></p>
+<p>At a KSh 58 shelf price, your 52.50 leaves the shop only 5.50 a pouch, under 10%. A new brand of fresh milk may have to sell for less than an established one. <strong>Do not plan on shortage prices.</strong> Ask shops, schools and hotels what they will pay in an ordinary month, and how soon.</p>
 
-<h3>One thing changed at a time (5,000 L/day, price 105)</h3>
-<div style="overflow-x:auto"><table>
-<tr><th>Variable</th><th>Plan</th><th>Break-even</th></tr>
-<tr><td>Selling price, KSh/L</td><td>105</td><td>not below 88</td></tr>
-<tr><td>Daily intake, L</td><td>5,000</td><td>not below 2,000</td></tr>
-<tr><td>Raw milk, KSh/L</td><td>65</td><td>not above 81</td></tr>
-<tr><td>Delivery, KSh/L</td><td>4</td><td>not above 21</td></tr>
-<tr><td>Milk losses</td><td>2.5%</td><td>not above 19%</td></tr>
-<tr><td>Freight and installation factor</td><td>1.6</td><td>not above 9</td></tr>
-</table></div>
+<h2>Five ways this goes wrong</h2>
+<ol>
+<li><strong>Buying for hourly capacity, not daily supply.</strong> A half-fed line still carries the full payroll.</li>
+<li><strong>Selling on credit without counting it.</strong> Profit on paper does not pay farmers on Friday.</li>
+<li><strong>Treating the cold chain as the shop’s job.</strong> Sour pouches come back with your name on them. Returns are not in the 2.5% loss.</li>
+<li><strong>Chasing speed.</strong> Faster flow means shorter holding.</li>
+<li><strong>Accepting a quotation without safety fittings and spares.</strong> A missing gasket can stop the plant while milk is still arriving.</li>
+</ol>
 
-<h3>Everything going wrong together</h3>
-<p>Take raw milk at 68, collection 6, delivery 8, film 460, losses 4%, installation factor 2.0, ghee at 600, raw fat 3.5%, recovery 75%, power at KSh 32 and a required return of 20%. Break-even becomes <strong>KSh 106 per litre</strong> at 5,000 L/day, one shilling above the planned price. At 3,000 L/day it is 116.</p>
+<h2>Before you pay a deposit</h2>
+<ol>
+<li>Log for several weeks how many litres farmers will really deliver, at what price and fat content, including a dry spell.</li>
+<li>Get written commitments for at least 3,000 litres a day at KSh 96 or more.</li>
+<li>Ask the dairy regulator about licences, staff qualifications and tests. In Kenya, one guide lists a KSh 6,000 annual “mini dairy” licence for 500–10,000 kg a day, and a levy of 1% of milk cost or 40 cents a kilo, whichever is higher.<sup><a href="#s18">18</a></sup> Confirm both.</li>
+<li>Get three quotations stating heat recovery, holding time at full flow, the diversion valve, the recorder, pressure control and spare gaskets.</li>
+<li>Price your water, power cuts and wastewater on the actual site.</li>
+</ol>
+<p><strong>Cannot secure about 2,000 litres a day?</strong> Do not shrink the sums to fit this line. Look at a batch pasteuriser. The same Kenyan guide shows 100-litre units from about KSh 150,000 to 320,000.<sup><a href="#s18">18</a></sup> That is a different business and needs its own calculation.</p>
 
-<h2>Are these values achievable?</h2>
-<div style="overflow-x:auto"><table>
-<tr><th>Value in the solution</th><th>Evidence</th><th>Verdict</th></tr>
-<tr><td>1,000 L/h, 5 h a day</td><td>Listed equipment rating</td><td>Easy for the machine; confirm the safety fittings</td></tr>
-<tr><td>Regeneration 85%</td><td>Up to 95% in large modern units</td><td>Achievable; make it a purchase condition</td></tr>
-<tr><td>Raw milk KSh 65</td><td>Government announcement, October 2026</td><td>Current, but shortage and dry seasons can push it up</td></tr>
-<tr><td>Price to plant KSh 105</td><td>Shops: KSh 60–62 per 500 ml before the 2026 shortage, 90–105 in December 2026</td><td>KSh 105 is 52.50 a pouch, about 13% under the pre-shortage shelf price. Plausible, not proven</td></tr>
-<tr><td>5,000 L/day bought and sold</td><td>None for your town</td><td>The optimistic part</td></tr>
-</table></div>
-<p>The pre-shortage price was for a well-known brand's long-life milk. A new fresh-milk brand may have to sell lower. The December prices come from a shortage and should not be planned on.</p>
+<h2>Re-price it where you live</h2>
+<p>Keep the physics. Replace the money.</p>
+<p class="f">break-even price ≈ cash cost per packed litre − by-product income per litre + capital and tax charge</p>
+<p>Here that is 87.23 − 4.74 + about 5.5 = <strong>about 88</strong>. The last term is what this model adds for investment, ramp-up and tax at 5,000 litres; it will differ with your prices, volume and lending rate. Use the shortcut to screen an idea, then build the year-by-year cash flow.</p>
 
-<h2>Before spending money</h2>
-<p>Record for several weeks how many litres suppliers will really deliver, at what price, with what fat. Get written commitments from shops and institutions for at least 3,000 litres a day at a price that clears the 96 break-even. Ask the dairy regulator what licences, staff qualifications and tests apply. Obtain three quotations with regeneration, safety fittings and spare gaskets stated. If you can secure less than about 2,000 litres a day, this line is too big: look at a smaller batch pasteuriser instead, which needs its own calculation.</p>
+<h2>Assumptions and limits</h2>
+<p>US$1 ≈ KSh 130.<sup><a href="#s19">19</a></sup> Other assumptions not stated above: rent KSh 100,000 a month; upkeep and insurance 4% of investment a year; admin, licences and tests KSh 1.2 million a year; water 1.5 L per litre of milk at KSh 150 per m³; cleaning chemicals KSh 3,000 and cleaning fuel 7.3 L a day; crates KSh 0.50 a litre; boiler efficiency 80%, diesel 36 MJ/L, 20% standby; refrigeration performance factor 2.5; cream 40% fat. Electric motor hours, cold-room load (72 kWh a day) and other power use are estimates. VAT and local tax treatment of milk were not checked; prices are taken as net of sales tax. The cited East African standard is the 2006 text; check for a newer edition. Supplier prices are asking prices, not quotations.</p>
+
+<h2>Sources</h2>
+<p>Opened 28 December 2026.</p>
+<ol class="src"><li id="s1"><a href="https://kenya-today.com/report-president-ruto-sets-ksh-65-per-litre-farmgate-milk-price-and-ksh-2-quarterly-bonus-14000/" rel="nofollow noopener">Kenya Today: farmgate price announcement</a></li><li id="s2"><a href="https://dairyprocessinghandbook.tetrapak.com/chapter/heat-exchangers" rel="nofollow noopener">Tetra Pak Dairy Processing Handbook: heat exchangers</a></li><li id="s3"><a href="https://beyond-machinery.en.made-in-china.com/product/ZCBELIuOGwWM/China-1000LPH-Milk-HTST-Plate-Pasteurizer.html" rel="nofollow noopener">Supplier listing: 1,000 L/h pasteuriser</a></li><li id="s4"><a href="https://law.resource.org/pub/eac/ibr/eas.69.2006.html" rel="nofollow noopener">East African Standard EAS 69:2006, pasteurised milk</a></li><li id="s5"><a href="https://centralmartsupermarket.com/ghee" rel="nofollow noopener">Centralmart: ghee shelf prices (undated)</a></li><li id="s6"><a href="https://inspection.canada.ca/en/preventive-controls/dairy-products/htst" rel="nofollow noopener">Canadian Food Inspection Agency: HTST systems</a></li><li id="s7"><a href="https://dairyprocessinghandbook.tetrapak.com/chapter/pasteurized-milk-products" rel="nofollow noopener">Tetra Pak handbook: pasteurised milk products</a></li><li id="s8"><a href="https://kocopackage.en.made-in-china.com/product/IwYaXDyOfofp/China-Koyo-Automatic-Liquid-Sachet-Juice-Water-and-Milk-Packaging-Pouch-Filling-Machine-with-The-Best-Price.html" rel="nofollow noopener">Supplier listing: pouch filler</a></li><li id="s9"><a href="https://dairyprocessinghandbook.tetrapak.com/chapter/cleaning-dairy-equipment" rel="nofollow noopener">Tetra Pak handbook: cleaning dairy equipment</a></li><li id="s10"><a href="https://genyondmachine.en.made-in-china.com/product/vCLEABJxODWi/China-Capacity-1000L-H-Milk-Fat-Cream-Separator-Machine-Price.html" rel="nofollow noopener">Supplier listing: cream separator</a></li><li id="s11"><a href="https://acemachinerychina.en.made-in-china.com/product/HnBYyCrGgpRS/China-Milk-Homogenizer-1000L-H-25MPa-Milk-Homogenizer-High-Pressure-Homogenizer-Machine.html" rel="nofollow noopener">Supplier listing: homogeniser</a></li><li id="s12"><a href="https://devotionboiler.en.made-in-china.com/product/CBaJEQkHYbWq/China-Gas-Oil-Fired-150-Kg-H-Vertical-Steam-Generator.html" rel="nofollow noopener">Supplier listing: boiler</a></li><li id="s13"><a href="https://rkmach.en.made-in-china.com/product/MvUEYiFubCkJ/China-3000L-Fresh-Milk-Cooling-Tank-tank-milk-cooler-.html" rel="nofollow noopener">Supplier listing: milk cooling tank</a></li><li id="s14"><a href="https://jmxiecheng.en.made-in-china.com/product/oFqfIgxyfuks/China-2-Ton-Water-Chiller-Price-Glycol-Water-Cooled-Chiller-for-Cooling.html" rel="nofollow noopener">Supplier listing: water chiller</a></li><li id="s15"><a href="https://plantmargin.com/tariffs" rel="nofollow noopener">PlantMargin: Kenya industrial tariff (25 KSh is our rounded allowance incl. VAT and demand charge)</a></li><li id="s16"><a href="https://kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476" rel="nofollow noopener">Kenyans.co.ke: fuel prices 15 Dec 2026 – 14 Jan 2027</a></li><li id="s17"><a href="https://www.standardmedia.co.ke/national/article/2001563564/milk-shortage-bites-nationwide-as-brokers-and-retailers-push-up-prices" rel="nofollow noopener">The Standard, 3 Dec 2026: milk shortage</a></li><li id="s18"><a href="https://www.agcenture.com/2026/11/09/milk-processing-in-kenya/" rel="nofollow noopener">Agcenture: milk processing in Kenya</a></li><li id="s19"><a href="https://kenyans.co.ke/news/130182-cbk-governor-explains-why-kenyan-shilling-has-weakened-against-us-dollar" rel="nofollow noopener">Kenyans.co.ke: exchange rate, December 2026</a></li></ol></article></body></html>
